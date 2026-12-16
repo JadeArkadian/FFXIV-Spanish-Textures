@@ -1,3 +1,4 @@
 [
-  { "name": "zone-duty-1", "prefixes": ["ui/icon/123000/", "ui/icon/124000/"], "samples": 30 }
+  { "name": "zone-duty-1", "prefixes": ["ui/icon/123000/", "ui/icon/124000/"], "samples": 30 },
+  { "name": "system-banner-1", "prefixes": ["ui/icon/120000/"], "samples": 10 }
 ]
