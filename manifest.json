@@ -3,30 +3,52 @@
   "textures": [
     {
       "path": "ui/icon/120000/en/120001.tex",
+<<<<<<< HEAD
       "sha256": "c6d316b823b3eaaf737baa2d52214d8dfcc8c706d2aa56452248dc87e7f56f54",
       "size": 94887,
       "vanillaSha256": "1be3654d59258ec8bc650b4ec26bce0dde8704db9f7b1fc9255828a607423d0e",
       "sourceSha256": "87f6560d984f6294364426ca10eee6ac5d524c05965e0691a9f2f6004bc16f24",
+=======
+      "sha256": "89f083379a46a2628fe2d06ea59c49708d12b26fa713ccab82d7fa89c0cc45a5",
+      "size": 76,
+      "vanillaSha256": "1be3654d59258ec8bc650b4ec26bce0dde8704db9f7b1fc9255828a607423d0e",
+      "sourceSha256": "5dd317945e546605c52a561306573c08509892ec380dd50ead996c17a9825f69",
+>>>>>>> main
       "dictionary": "system-banner-1"
     },
     {
       "path": "ui/icon/120000/en/120001_hr1.tex",
+<<<<<<< HEAD
       "sha256": "d0b1e035cb38824757e7e25282e5ccaa7d86719503ee19092c56df7040e2788e",
       "size": 271743,
       "vanillaSha256": "be0799e767f451033c4af80fe4bbeecc7e505eda2761417523944c65906dfdc1",
       "sourceSha256": "87f6560d984f6294364426ca10eee6ac5d524c05965e0691a9f2f6004bc16f24",
+=======
+      "sha256": "db5f7af9e4461fd10f39254d5e059e36fbe719077f301257e6201bffd4d9d4ee",
+      "size": 186,
+      "vanillaSha256": "be0799e767f451033c4af80fe4bbeecc7e505eda2761417523944c65906dfdc1",
+      "sourceSha256": "5dd317945e546605c52a561306573c08509892ec380dd50ead996c17a9825f69",
+>>>>>>> main
       "dictionary": "system-banner-1"
     },
     {
       "path": "ui/icon/120000/en/120002.tex",
+<<<<<<< HEAD
       "sha256": "70e350a5a1c32d2e657c2d109026bd3693eb0291ccadf6c9761c1ed2fef5abcc",
       "size": 109511,
       "vanillaSha256": "4d979915b0a85dad8f6f255790530102893947587a82247f1f6db02d6298a001",
       "sourceSha256": "3bd7c71da70fa4b8ea694f066d44ecddf48fbd366b8df11496dbc84ed1542ccc",
+=======
+      "sha256": "c2465ba787505ba19d1835a1a370e9d4f5c0050f651e5d9ef0396db6c806d7b0",
+      "size": 77560,
+      "vanillaSha256": "4d979915b0a85dad8f6f255790530102893947587a82247f1f6db02d6298a001",
+      "sourceSha256": "16f8cca5f89e9a6852ffa974cccabeaf3d24b20894d6e4aaa3259f4aeb3fa235",
+>>>>>>> main
       "dictionary": "system-banner-1"
     },
     {
       "path": "ui/icon/120000/en/120002_hr1.tex",
+<<<<<<< HEAD
       "sha256": "6d60f07ff3f8acfa45a609acb9d9c78674221cfbe96d48a7b886fda85b2f7491",
       "size": 309165,
       "vanillaSha256": "4ecb879c1526bdf02f18e4c3db9d7c9bc68c1082501b2d9253d975dd9dfbf2e8",
@@ -9296,8 +9318,62 @@
       "vanillaSha256": "5de5cd6132a878760c582a9d92617fe0e5d33873372790c0a419df538bc119bd",
       "sourceSha256": "9ba49b26cb83f34a9c506540c48d5447d1035d20eb802389940bf89c57798387",
       "dictionary": "zone-duty-1"
+=======
+      "sha256": "3959ce5e2a7e6747d3a07555025af491a0ab4751cfd3f469cb85af3b23e4edf4",
+      "size": 225307,
+      "vanillaSha256": "4ecb879c1526bdf02f18e4c3db9d7c9bc68c1082501b2d9253d975dd9dfbf2e8",
+      "sourceSha256": "16f8cca5f89e9a6852ffa974cccabeaf3d24b20894d6e4aaa3259f4aeb3fa235",
+      "dictionary": "system-banner-1"
+>>>>>>> main
     },
     {
+      "path": "ui/icon/123000/en/123001.tex",
+      "sha256": "3d6fe43a3ae2c37b4a87f8477efd38068ba28582253fbf28a37357817fe013d1",
+      "size": 18727,
+      "vanillaSha256": "8d19a96b2083f886bda8b225e3d5bab8e03cb832dd0e45732770b64bae793965",
+      "sourceSha256": "105a7f06ff40aeb36f647ef92f60e21a349a8a689584edb6060282e628587699",
+      "dictionary": "zone-duty-1"
+    },
+    {
+      "path": "ui/icon/123000/en/123001_hr1.tex",
+      "sha256": "d2791df1466ba767da7951ba0eb076f56469ccdcb40f05603ef47de3dbc3c32f",
+      "size": 62808,
+      "vanillaSha256": "9c16240402e3f82aa1a7f60bd11aad631bf21d9c0e01ab62f34e730ec9d507d8",
+      "sourceSha256": "105a7f06ff40aeb36f647ef92f60e21a349a8a689584edb6060282e628587699",
+      "dictionary": "zone-duty-1"
+    },
+    {
+      "path": "ui/icon/123000/en/123002.tex",
+      "sha256": "8f2951bb3e57da53760fb1c049a1bf3f1c14ea282074f3aa1fda931cf565127b",
+      "size": 26410,
+      "vanillaSha256": "c5e664bc5c490e64d8eda1db45a583343767dd34a714f6323bd4c7febb0141ba",
+      "sourceSha256": "a0140165e7f392bb88860e05c71d1b3ab5ffd20d743126784494e41740c4144e",
+      "dictionary": "zone-duty-1"
+    },
+    {
+      "path": "ui/icon/123000/en/123002_hr1.tex",
+      "sha256": "f75ca8f817b681e7df6afb8553adcbbede57a7fc9928837be49ec6271ecef655",
+      "size": 91079,
+      "vanillaSha256": "800ab1e9c5615e3b087255e3c3e21f6db577d3f5394c3db8692d89820a815924",
+      "sourceSha256": "a0140165e7f392bb88860e05c71d1b3ab5ffd20d743126784494e41740c4144e",
+      "dictionary": "zone-duty-1"
+    },
+    {
+      "path": "ui/icon/123000/en/123003.tex",
+      "sha256": "ff736be9edd63a257e26f98f434aff08ef28527e1f01d7364739db3d6fa3b4a1",
+      "size": 22375,
+      "vanillaSha256": "07737772555359795d2bba9eef68707b0a6f808483133a19fb220269d0b0d2aa",
+      "sourceSha256": "9ba49b26cb83f34a9c506540c48d5447d1035d20eb802389940bf89c57798387",
+      "dictionary": "zone-duty-1"
+    },
+    {
+      "path": "ui/icon/123000/en/123003_hr1.tex",
+      "sha256": "fde944f2caf2e431d4a46f39582fa9570d49f05ec3df004c8a6f24284a05b3ee",
+      "size": 75458,
+      "vanillaSha256": "5de5cd6132a878760c582a9d92617fe0e5d33873372790c0a419df538bc119bd",
+      "sourceSha256": "9ba49b26cb83f34a9c506540c48d5447d1035d20eb802389940bf89c57798387",
+      "dictionary": "zone-duty-1"
+    },
       "path": "ui/icon/123000/en/123004.tex",
       "sha256": "dda45e99c6e2557c4b4df804576451ed57169b1f569c854e883de99fec83e073",
       "size": 33,
@@ -15495,6 +15571,7 @@
       "vanillaSha256": "93fbc9ea123f923d0c23e011161fffe43e35cad80bfd641f2923c0a9e097f13d",
       "sourceSha256": "ec15cb72ea59560b80b8e6a98f7e493b9535fd09e2b383f388023fce9d025a33"
     },
+<<<<<<< HEAD
     {
       "path": "ui/icon/181000/en/181121.tex",
       "sha256": "715695fb2d037fe4f50390454c4110c61f998c209ff4454b9c12f7786fc95240",
@@ -15802,6 +15879,8 @@
       "size": 48390,
       "vanillaSha256": "c5ad6616e4437472fb37d3add3c73915aceb9991175006633fa57b27c276f29f",
       "sourceSha256": "3522a750e76e36dccfc31ffa0f0bba93889218dbdcefe79faeac38c004423876"
+=======
+>>>>>>> main
     }
   ],
   "dictionaries": [

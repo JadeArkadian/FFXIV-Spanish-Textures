@@ -68,8 +68,12 @@ parte menos. Cada textura sigue siendo un fichero propio, así que se descarga s
 Desde el repositorio del Patcher, con una instalación local del juego:
 
 ```bash
-dotnet run --project tools/XivSpanish.TextureBuilder -c Release -- export --upstream ../FFXIV-Spanish --game <carpeta game de FFXIV> --out ../FFXIV-Spanish-Textures
+dotnet run --project tools/XivSpanish.TextureBuilder -c Release -- export
 ```
+
+Sin opciones usa los repositorios hermanos (`../FFXIV-Spanish` como fuente, `../FFXIV-Spanish-Textures`
+como destino) y detecta sola la instalación del juego. `--upstream`, `--out` y `--game` permiten
+indicar otras rutas.
 
 Después se revisa el diff y se hace commit y push a mano. Los clientes leen siempre la rama `main`.
 
