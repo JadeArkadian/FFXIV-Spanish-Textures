@@ -11,7 +11,7 @@ herramienta a partir de las fuentes `.psd` del proyecto de traducción.
 ```text
 manifest.json                                    lista de texturas y diccionarios publicados
 dictionaries.json                                qué texturas comparten diccionario (lo lee el exportador)
-dict/zone-duty-1.zst                             un diccionario de compresión compartido
+dict/zone-duty-2.zst                             un diccionario de compresión compartido
 tex/ui/icon/124000/en/124308_hr1.tex.zst         una textura, en su ruta del juego
 tex/ui/icon/124000/en/124308.tex.zst             su versión de baja resolución
 ```
@@ -21,9 +21,9 @@ tex/ui/icon/124000/en/124308.tex.zst             su versión de baja resolución
 
 ## Diccionarios
 
-Las texturas de un mismo estilo se parecen mucho entre sí. Un diccionario son unas cuantas de ellas
-puestas una tras otra; el resto del grupo se comprime «contra» él y ocupa alrededor de una cuarta
-parte menos. Cada textura sigue siendo un fichero propio, así que se descarga solo lo que cambia.
+Las texturas de un mismo estilo se parecen mucho entre sí. Un diccionario reúne los bloques de unas
+cuantas de ellas, cada bloque una sola vez, y el resto del grupo se comprime «contra» él y ocupa menos.
+Cada textura sigue siendo un fichero propio, así que se descarga solo lo que cambia.
 
 - El cliente descarga el diccionario una vez, antes que las texturas que lo necesitan.
 - **Un diccionario publicado no se regenera nunca.** Cambiarlo obligaría a recomprimir y volver a
@@ -43,14 +43,14 @@ parte menos. Cada textura sigue siendo un fichero propio, así que se descarga s
     {
       "path": "ui/icon/124000/en/124308_hr1.tex",
       "sha256": "huella del fichero .tex.zst",
-      "size": 149233,
+      "size": 64099,
       "vanillaSha256": "huella de la textura original del juego al exportar",
       "sourceSha256": "huella de la fuente .psd",
-      "dictionary": "zone-duty-1"
+      "dictionary": "zone-duty-2"
     }
   ],
   "dictionaries": [
-    { "name": "zone-duty-1", "sha256": "huella de dict/zone-duty-1.zst", "size": 3737928 }
+    { "name": "zone-duty-2", "sha256": "huella de dict/zone-duty-2.zst", "size": 2034923 }
   ]
 }
 ```
